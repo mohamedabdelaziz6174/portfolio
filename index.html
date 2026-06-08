@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohamed M. AbdelAziz — Machine Learning Engineer specializing in AI, Deep Learning, and Data Science. Explore my projects, skills, and experience.">
+    <meta name="keywords" content="Mohamed AbdelAziz, Machine Learning, AI Engineer, Portfolio, Deep Learning, Data Science">
+    <meta name="author" content="Mohamed M. AbdelAziz">
+    <meta property="og:title" content="Mohamed M. AbdelAziz | ML Engineer Portfolio">
+    <meta property="og:description" content="Machine Learning Engineer specializing in AI, Deep Learning, and predictive analytics.">
+    <meta property="og:type" content="website">
+    <title>Mohamed M. AbdelAziz | Machine Learning Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-bracket">&lt;</span>M.A<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-title">Mohamed M. AbdelAziz</h1>
+            <div class="typewriter-wrapper">
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description">
+                Passionate about building intelligent systems that solve real-world problems.
+                Specializing in Machine Learning pipelines, predictive analytics, and deep learning architectures.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View My Work
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                </a>
+            </div>
+            <div class="hero-scroll-indicator">
+                <div class="mouse">
+                    <div class="mouse-wheel"></div>
+                </div>
+                <p>Scroll Down</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I'm a <strong>Machine Learning Engineer</strong> and recent graduate from the 
+                        <strong>Faculty of Artificial Intelligence</strong> at Kafr El Sheikh University, Egypt.
+                        My journey in AI began with a deep curiosity about how machines can learn from data 
+                        to make intelligent decisions.
+                    </p>
+                    <p>
+                        I specialize in developing end-to-end ML pipelines — from exploratory data analysis 
+                        and feature engineering to model training, evaluation, and deployment. My experience 
+                        spans predictive maintenance systems, medical image classification, and in-depth data analysis projects.
+                    </p>
+                    <p>
+                        Certified by <strong>Huawei (HCIA-AI)</strong> with a perfect score, I'm committed to 
+                        continuous learning and pushing the boundaries of what AI can achieve. I thrive on 
+                        turning complex data into actionable insights and scalable solutions.
+                    </p>
+                </div>
+                <div class="stats-grid reveal">
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-label">HCIA-AI Score</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">Best Model Accuracy</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">NTI Final Evaluation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-container">
+                <div class="skills-categories">
+                    <!-- ML & Data Science -->
+                    <div class="skill-category reveal">
+                        <div class="category-title">
+                            <i class="fas fa-brain"></i>
+                            <h3>Machine Learning & Data Science</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">ML Pipelines</span>
+                            <span class="skill-tag">Exploratory Data Analysis</span>
+                            <span class="skill-tag">Data Preprocessing</span>
+                            <span class="skill-tag">Feature Engineering</span>
+                            <span class="skill-tag">Model Training</span>
+                            <span class="skill-tag">Model Evaluation</span>
+                            <span class="skill-tag">Classification</span>
+                            <span class="skill-tag">Regression</span>
+                            <span class="skill-tag">Clustering</span>
+                            <span class="skill-tag">Deep Learning</span>
+                            <span class="skill-tag">Computer Vision</span>
+                            <span class="skill-tag">SMOTE</span>
+                        </div>
+                    </div>
+                    <!-- Python Libraries -->
+                    <div class="skill-category reveal">
+                        <div class="category-title">
+                            <i class="fas fa-code"></i>
+                            <h3>Python Libraries & Frameworks</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Scikit-learn</span>
+                            <span class="skill-tag">XGBoost</span>
+                            <span class="skill-tag">PyTorch</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">NumPy</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">Matplotlib</span>
+                            <span class="skill-tag">Seaborn</span>
+                            <span class="skill-tag">Plotly</span>
+                            <span class="skill-tag">Streamlit</span>
+                        </div>
+                    </div>
+                    <!-- Tools & Deployment -->
+                    <div class="skill-category reveal">
+                        <div class="category-title">
+                            <i class="fas fa-cloud"></i>
+                            <h3>Tools & Deployment</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Google Cloud Run</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">Jupyter Notebook</span>
+                            <span class="skill-tag">Kaggle</span>
+                            <span class="skill-tag">Data Visualization</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skills Orbit Visual -->
+                <div class="skills-visual reveal">
+                    <div class="skill-orbit">
+                        <div class="orbit-center">
+                            <i class="fas fa-atom"></i>
+                            <span>AI / ML</span>
+                        </div>
+                        <div class="orbit-ring orbit-ring-1">
+                            <div class="orbit-item" style="--angle: 0deg;"><span>Python</span></div>
+                            <div class="orbit-item" style="--angle: 90deg;"><span>PyTorch</span></div>
+                            <div class="orbit-item" style="--angle: 180deg;"><span>Sklearn</span></div>
+                            <div class="orbit-item" style="--angle: 270deg;"><span>XGBoost</span></div>
+                        </div>
+                        <div class="orbit-ring orbit-ring-2">
+                            <div class="orbit-item" style="--angle: 45deg;"><span>Pandas</span></div>
+                            <div class="orbit-item" style="--angle: 135deg;"><span>NumPy</span></div>
+                            <div class="orbit-item" style="--angle: 225deg;"><span>TF</span></div>
+                            <div class="orbit-item" style="--angle: 315deg;"><span>Plotly</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EXPERIENCE SECTION ============ -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <!-- Experience 0: Elevvo Pathways -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-role">
+                                <h3>Machine Learning Intern</h3>
+                            </div>
+                            <span class="timeline-date">Feb 2026 — Mar 2026</span>
+                        </div>
+                        <p class="timeline-company">
+                            <i class="fas fa-building"></i> Elevvo Pathways — Cairo, Egypt · Remote
+                        </p>
+                        <ul class="timeline-details">
+                            <li>Completed a 1-month intensive ML internship focused on transitioning from theory to hands-on practice.</li>
+                            <li>Handled <strong>imbalanced datasets using SMOTE</strong> and performed comprehensive EDA to understand data quality and patterns.</li>
+                            <li>Built foundational projects across <strong>classification, regression, and clustering</strong> tasks on real-world datasets.</li>
+                            <li>Compared models including <strong>Random Forest, XGBoost, and K-Means</strong>, developing a practical mindset for algorithm selection.</li>
+                            <li>Strengthened skills in data preprocessing, feature analysis, and model evaluation best practices.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Experience 1: NTI / Huawei -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-role">
+                                <h3>AI Track Participant</h3>
+                            </div>
+                            <span class="timeline-date">Apr 2025 — May 2025</span>
+                        </div>
+                        <p class="timeline-company">
+                            <i class="fas fa-building"></i> NTI / Huawei Egyptian Talent Academy — Mansoura, EG
+                        </p>
+                        <ul class="timeline-details">
+                            <li>Achieved a perfect <strong>1000/1000</strong> on the HCIA-AI exam, mastering core AI and Deep Learning concepts.</li>
+                            <li>Attained a <strong>100% final evaluation</strong> by implementing and evaluating basic neural network architectures.</li>
+                            <li>Ranked among <strong>top-performing participants</strong> in the track supported by Ministry of Communications (MCIT).</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Experience 2 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-role">
+                                <h3>Artificial Intelligence Intern</h3>
+                            </div>
+                            <span class="timeline-date">Sep 2024 — Oct 2024</span>
+                        </div>
+                        <p class="timeline-company">
+                            <i class="fas fa-building"></i> National Telecommunication Institute (NTI) — Mansoura, EG
+                        </p>
+                        <ul class="timeline-details">
+                            <li>Implemented fundamental ML and DL models for various classification and regression tasks.</li>
+                            <li>Utilized <strong>Scikit-learn and TensorFlow</strong> to build, train, and evaluate models on diverse datasets.</li>
+                            <li>Applied data preprocessing and feature engineering to enhance model performance and accuracy.</li>
+                            <li>Conducted exploratory data analysis (EDA) using <strong>Python and Pandas</strong> to extract meaningful insights.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: Zero Downtime -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-jet-fighter"></i>
+                        </div>
+                        <h3>Zero Downtime</h3>
+                        <p class="project-subtitle">Predictive Maintenance for NASA Engines</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">XGBoost</span>
+                        <span class="tech-badge">Scikit-learn</span>
+                    </div>
+                    <p class="project-description">
+                        Built an ML pipeline using NASA C-MAPPS data to predict the Remaining Useful Life (RUL) of turbofan engines, successfully benchmarking multiple ML models for proactive maintenance strategies.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://kaggle.com/mohamedabdelaziz6174" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Jan 2026</span>
+                </div>
+
+                <!-- Project 2: Forest Cover CLF -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Forest Cover CLF</h3>
+                        <p class="project-subtitle">EDA + Random Forest vs XGBoost</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">XGBoost</span>
+                        <span class="tech-badge">Random Forest</span>
+                        <span class="tech-badge">Scikit-learn</span>
+                    </div>
+                    <p class="project-description">
+                        Multi-class classification of forest cover types using the Forest Cover Type Dataset. Includes in-depth EDA and performance comparison between Random Forest and XGBoost classifiers.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://www.kaggle.com/code/mohamedabdelaziz6174/forest-cover-clf-eda-rf-vs-xgb" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Feb 2026</span>
+                </div>
+
+                <!-- Project 3: Student Score Prediction -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Student Score Prediction</h3>
+                        <p class="project-subtitle">Regression Analysis on Performance Factors</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Scikit-learn</span>
+                        <span class="tech-badge">Pandas</span>
+                        <span class="tech-badge">Matplotlib</span>
+                    </div>
+                    <p class="project-description">
+                        Predictive regression model built on the Student Performance Factors dataset to accurately forecast exam scores based on behavioral and academic features.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://www.kaggle.com/code/mohamedabdelaziz6174/student-score-prediction" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Feb 2026</span>
+                </div>
+
+                <!-- Project 4: Under the Hood -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Under the Hood</h3>
+                        <p class="project-subtitle">A Critical EDA of Car Prices</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Seaborn</span>
+                        <span class="tech-badge">Pandas</span>
+                    </div>
+                    <p class="project-description">
+                        In-depth exploratory data analysis and data cleaning of 2,500 car records to uncover market trends, validate data integrity, and visualize pricing correlations via Seaborn.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://kaggle.com/mohamedabdelaziz6174" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Sep 2025</span>
+                </div>
+
+                <!-- Project 5: EyeQ -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>EyeQ</h3>
+                        <p class="project-subtitle">Retinal Disease Classification Platform</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">PyTorch</span>
+                        <span class="tech-badge">ConvNeXt</span>
+                    </div>
+                    <p class="project-description">
+                        Collaborated in a multidisciplinary team to develop an end-to-end platform for early diagnosis of retinal diseases, achieving a state-of-the-art 98.11% accuracy using ConvNeXt.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://kaggle.com/mohamedabdelaziz6174" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Jul 2025 — Graduation Project</span>
+                </div>
+
+                <!-- Project 6: Customer Segmentation -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Customer Segmentation</h3>
+                        <p class="project-subtitle">EDA + K-Means + DBSCAN</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">K-Means</span>
+                        <span class="tech-badge">DBSCAN</span>
+                    </div>
+                    <p class="project-description">
+                        Customer segmentation analysis exploring K-Means and DBSCAN clustering techniques with comprehensive Exploratory Data Analysis.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://www.kaggle.com/code/mohamedabdelaziz6174/customer-segmentation-eda-k-means-dbscan" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Mar 2026</span>
+                </div>
+
+                <!-- Project 7: NSL-KDD -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>NSL-KDD</h3>
+                        <p class="project-subtitle">The 99% Accuracy Illusion</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Scikit-learn</span>
+                        <span class="tech-badge">Pandas</span>
+                    </div>
+                    <p class="project-description">
+                        Critical analysis of the NSL-KDD dataset investigating the high accuracy illusion and bias in network intrusion detection models.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://www.kaggle.com/code/mohamedabdelaziz6174/nsl-kdd-the-99-accuracy-illusion" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Feb 2026</span>
+                </div>
+
+                <!-- Project 8: Loan Approval CLF -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <h3>Loan Approval CLF</h3>
+                        <p class="project-subtitle">EDA + SMOTE | LogReg vs RF</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">SMOTE</span>
+                        <span class="tech-badge">Random Forest</span>
+                    </div>
+                    <p class="project-description">
+                        Predictive classification model for loan approvals, handling imbalanced data with SMOTE and benchmarking Logistic Regression against Random Forest.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://www.kaggle.com/code/mohamedabdelaziz6174/loan-approval-clf-eda-smote-logreg-vs-rf" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <i class="fab fa-kaggle"></i> Kaggle Notebook
+                        </a>
+                    </div>
+                    <span class="project-date-badge">Mar 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-card reveal">
+                <div class="education-header">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-info">
+                        <h3>Bachelor's Degree in Artificial Intelligence</h3>
+                        <p class="education-university">
+                            <i class="fas fa-university"></i> Faculty of Artificial Intelligence, Kafr El Sheikh University
+                        </p>
+                        <p class="education-location">
+                            <i class="fas fa-map-marker-alt"></i> Kafr El Sheikh, Egypt
+                        </p>
+                    </div>
+                    <span class="education-date">Sep 2021 — July 2025</span>
+                </div>
+                <div class="coursework">
+                    <h4>Relevant Coursework</h4>
+                    <div class="coursework-tags">
+                        <span class="course-tag">Machine Learning</span>
+                        <span class="course-tag">Deep Learning</span>
+                        <span class="course-tag">Neural Networks</span>
+                        <span class="course-tag">Computer Vision</span>
+                        <span class="course-tag">Probability & Statistics</span>
+                        <span class="course-tag">Data Visualization</span>
+                        <span class="course-tag">Linear Algebra</span>
+                        <span class="course-tag">Optimization Techniques</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Certifications -->
+            <div class="certifications reveal">
+                <h3 class="cert-title">Certifications & Honors</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>HCIA-AI Certified</h4>
+                            <p>Huawei — Perfect Score 1000/1000</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>ML Internship Program</h4>
+                            <p>Elevvo Pathways — Hands-on ML Implementation</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h4>AI Internship Completion</h4>
+                            <p>National Telecommunication Institute (NTI)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info reveal">
+                    <h3>Let's Work Together</h3>
+                    <p>
+                        I'm always open to discussing new projects, opportunities in AI/ML, 
+                        or potential collaborations. Feel free to reach out!
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:mohamed.abdelaziz.6174@gmail.com" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">mohamed.abdelaziz.6174@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:+201099645985" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+20 109 964 5985</span>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/-mohamed-abdelaziz-" target="_blank" rel="noopener noreferrer" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">Mohamed AbdelAziz</span>
+                            </div>
+                        </a>
+                        <a href="https://kaggle.com/mohamedabdelaziz6174" target="_blank" rel="noopener noreferrer" class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fab fa-kaggle"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Kaggle</span>
+                                <span class="contact-value">mohamedabdelaziz6174</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Egypt</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>M.A<span class="logo-bracket">/&gt;</span>
+                </a>
+                <div class="footer-links">
+                    <a href="https://linkedin.com/in/-mohamed-abdelaziz-" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://kaggle.com/mohamedabdelaziz6174" target="_blank" rel="noopener noreferrer" aria-label="Kaggle">
+                        <i class="fab fa-kaggle"></i>
+                    </a>
+                    <a href="mailto:mohamed.abdelaziz.6174@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">
+                    &copy; 2026 Mohamed M. AbdelAziz. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
